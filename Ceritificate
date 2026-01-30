@@ -94,7 +94,7 @@
    =========================== */
 
 const certificates = {
-    "PB1001": { name: "Rahul Sharma", course: "PowerrBag Training", date: "Jan 2026" },
+    "ADAS1001": { name: "Ipshita Tiwari", course: "Project Management Internship", date: "25th Jan 2026" },
     "PB1002": { name: "Anjali Gupta", course: "Internship Completion", date: "Jan 2026" },
     "PB1003": { name: "Amit Verma", course: "Product Workshop", date: "Jan 2026" }
 };
